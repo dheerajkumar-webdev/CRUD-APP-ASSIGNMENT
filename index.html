@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TaskFlow Pro · Simple task manager</title>
+<meta name="description" content="TaskFlow Pro — Plan Better. Focus Deeper. Achieve More.">
+<meta name="theme-color" content="#7655D9">
+<link rel="icon" href="assets/logos/favicon.svg" type="image/svg+xml">
+<script>try{var p=JSON.parse(localStorage.getItem('taskflow_preferences')||'{}');var t=p.theme||'light';if(t==='system')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body data-base="" data-page="landing" data-shell="public">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="lp-nav" id="nav">
+  <div class="lp-wrap">
+    <a class="lp-brand" href="index.html"><img src="assets/logos/logo.svg" width="32" height="32" alt=""><span>TaskFlow <b>Pro</b></span></a>
+    <nav class="lp-links" id="nav-links" aria-label="Primary">
+      <a href="#features">Features</a><a href="#calendar">Calendar</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="lp-actions">
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle theme"></button>
+      <span data-guest><a class="btn btn-ghost login-btn" href="auth/login.html">Log in</a> <a class="btn btn-primary" href="auth/signup.html">Get started</a></span>
+      <a class="btn btn-primary" data-user hidden href="pages/dashboard.html">Open dashboard</a>
+    </div>
+    <button class="icon-btn" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="lp-hero">
+  <div class="lp-wrap">
+    <div>
+      <span class="lp-badge">✦ A college project — frontend only</span>
+      <h1>Plan Better. <span>Focus Deeper.</span> Achieve More.</h1>
+      <p class="lead">TaskFlow Pro is a simple task manager: add tasks, set priorities and due dates, group them into projects and see everything on a calendar.</p>
+      <div class="lp-cta"><a class="btn btn-primary btn-lg" href="auth/signup.html">Create free account</a><a class="btn btn-ghost btn-lg" href="auth/login.html">Log in</a></div>
+      <p class="fine">Your data stays in your browser.</p>
+    </div>
+    <div class="lp-preview" aria-hidden="true">
+      <div class="pv-side"><i></i><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="pv-main">
+        <div class="pv-head"><b>Good morning 👋</b><span class="pv-pill">+ New task</span></div>
+        <div class="pv-stats"><div><b>5</b><span>Due today</span></div><div><b>86%</b><span>Completed</span></div><div><b>2</b><span>Overdue</span></div></div>
+        <div class="pv-task"><span class="c"></span>Test website on mobile<em class="m">Medium</em></div>
+        <div class="pv-task"><span class="c on"></span>Finish project report<em class="m">Medium</em></div>
+        <div class="pv-task"><span class="c"></span>Prepare viva slides<em>High</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lp-section" id="features"><div class="lp-wrap">
+  <div class="lp-head reveal"><div class="eyebrow">Features</div><h2>Everything you need to get things done</h2><p>Simple tools that work together, without the clutter.</p></div>
+  <div class="feat-grid"><div class="feat reveal"><div class="stat-ic" style="background:#7655D922;color:#7655D9"><b style="font-size:20px">✓</b></div><h3>Task management</h3><p>Add, edit, complete and delete tasks with a title, description, priority and due date.</p></div><div class="feat reveal"><div class="stat-ic" style="background:#2F7DE122;color:#2F7DE1"><b style="font-size:20px">☀</b></div><h3>Today & Upcoming</h3><p>See what is due today, what is coming next and everything you have completed.</p></div><div class="feat reveal"><div class="stat-ic" style="background:#E0457B22;color:#E0457B"><b style="font-size:20px">⌕</b></div><h3>Search & filters</h3><p>Find any task by text, or filter by priority, status, project and due date.</p></div><div class="feat reveal"><div class="stat-ic" style="background:#12A15022;color:#12A150"><b style="font-size:20px">▤</b></div><h3>Projects</h3><p>Group related tasks into projects and track progress as you finish them.</p></div><div class="feat reveal"><div class="stat-ic" style="background:#D98A0622;color:#D98A06"><b style="font-size:20px">▦</b></div><h3>Calendar</h3><p>A month view of your deadlines. Drag a task to another day to reschedule it.</p></div><div class="feat reveal"><div class="stat-ic" style="background:#0E9AA722;color:#0E9AA7"><b style="font-size:20px">◐</b></div><h3>Dark mode & mobile</h3><p>Light, dark or system theme, and a layout that works on phones, tablets and desktops.</p></div></div>
+</div></section>
+
+<section class="lp-section alt" id="calendar"><div class="lp-wrap lp-split">
+  <div class="reveal"><div class="eyebrow" style="color:var(--primary);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase">Calendar</div><h2>See your month at a glance</h2><p>Every task with a due date appears on the calendar. Click a day to see its tasks or add a new one.</p>
+    <ul><li><span class="i">✓</span> Colour shows each task’s priority</li><li><span class="i">✓</span> Drag and drop to reschedule (desktop)</li><li><span class="i">✓</span> Works on desktop and mobile</li></ul></div>
+  <div class="mock-kanban reveal" aria-hidden="true">
+    <div class="mk-col"><h5>Today <span>2</span></h5><div class="mk-card" style="--c:#D98A06">Prepare viva slides<small>High priority</small></div><div class="mk-card" style="--c:#2F7DE1">Write README<small>Medium priority</small></div></div>
+    <div class="mk-col"><h5>Tomorrow <span>1</span></h5><div class="mk-card" style="--c:#2F7DE1">Test on mobile<small>Website project</small></div></div>
+    <div class="mk-col"><h5>Done <span>2</span></h5><div class="mk-card" style="--c:#12A150">Create JSON data<small>Completed</small></div><div class="mk-card" style="--c:#12A150">Set up folders<small>Completed</small></div></div>
+  </div>
+</div></section>
+
+<section class="lp-section" id="faq"><div class="lp-wrap">
+  <div class="lp-head reveal"><div class="eyebrow">FAQ</div><h2>Questions, answered</h2></div>
+  <div class="lp-faq"><details class="faq-item reveal"><summary>Is TaskFlow Pro free?</summary><p>Yes. Everything runs for free in your browser.</p></details><details class="faq-item reveal"><summary>Where is my data stored?</summary><p>Only in your browser’s LocalStorage. Nothing is sent to a server, so clearing site data removes it.</p></details><details class="faq-item reveal"><summary>Does it work on mobile?</summary><p>Yes. The layout adapts to phones, tablets and desktops, with touch-friendly controls.</p></details></div>
+</div></section>
+
+<section class="lp-section" style="padding-bottom:0"><div class="lp-wrap"><div class="lp-band reveal"><h2>Ready to plan your next win?</h2><p>Create an account in seconds — your data never leaves your browser.</p><div class="lp-cta" style="justify-content:center"><a class="btn btn-primary btn-lg" href="auth/signup.html">Get started</a><a class="btn btn-ghost btn-lg" href="auth/login.html">Log in</a></div></div></div></section>
+</main>
+<footer class="lp-footer">
+  <div class="lp-wrap">
+    <div><a class="lp-brand" href="index.html"><img src="assets/logos/logo.svg" width="30" height="30" alt=""><span>TaskFlow <b>Pro</b></span></a><p>Plan Better. Focus Deeper. Achieve More. A frontend-only college project.</p></div>
+    <div><h5>Product</h5><a href="#features">Features</a><a href="#calendar">Calendar</a></div>
+    <div><h5>Account</h5><a href="auth/login.html">Log in</a><a href="auth/signup.html">Sign up</a><a href="auth/forgot-password.html">Forgot password</a></div>
+    <div><h5>Help</h5><a href="#faq">FAQ</a></div>
+  </div>
+  <div class="lp-copy"><span>© 2026 TaskFlow Pro</span><span>Data is stored locally in your browser.</span></div>
+</footer>
+<script src="js/storage.js"></script>
+<script src="js/fetch-data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

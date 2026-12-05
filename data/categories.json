@@ -1,0 +1,32 @@
+[
+ {
+  "id": "work",
+  "name": "Work",
+  "color": "#7655D9"
+ },
+ {
+  "id": "study",
+  "name": "Study",
+  "color": "#2F7DE1"
+ },
+ {
+  "id": "personal",
+  "name": "Personal",
+  "color": "#E0457B"
+ },
+ {
+  "id": "health",
+  "name": "Health",
+  "color": "#12A150"
+ },
+ {
+  "id": "finance",
+  "name": "Finance",
+  "color": "#D98A06"
+ },
+ {
+  "id": "home",
+  "name": "Home",
+  "color": "#0E9AA7"
+ }
+]

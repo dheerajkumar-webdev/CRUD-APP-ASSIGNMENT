@@ -1,0 +1,58 @@
+/* =========================================================
+   TaskFlow Pro — material.css
+   Google Tasks / Material-style look: light sidebar with pill navigation, a "Create" button,
+   flat bordered cards, pill buttons, quiet task rows. Loaded after the base styles.
+   ========================================================= */
+:root {
+  --font: "Google Sans", "Product Sans", Roboto, Inter, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --shadow-sm: none; --shadow: 0 2px 8px rgba(36,32,57,.08);
+  --radius: 14px;
+}
+[data-theme="dark"] { --shadow-sm: none; }
+h1 { font-weight: 500; font-size: 28px; letter-spacing: -.015em; } h2, h3 { font-weight: 500; } h4 { font-weight: 600; }
+body { background: var(--bg); }
+
+/* ---- sidebar (light, like Google apps) ---- */
+:root:not([data-theme="dark"]) .sidebar { background: var(--surface); color: var(--text); border-right: 1px solid var(--border); }
+:root:not([data-theme="dark"]) .sb-head { border-bottom: 0; }
+:root:not([data-theme="dark"]) .brand { color: var(--text); } :root:not([data-theme="dark"]) .brand b { color: var(--primary); }
+:root:not([data-theme="dark"]) .sb-collapse { color: var(--muted); } :root:not([data-theme="dark"]) .sb-collapse:hover { background: var(--surface-2); color: var(--text); }
+:root:not([data-theme="dark"]) .sb-label { color: var(--muted-2); }
+:root:not([data-theme="dark"]) .sb-link { color: var(--text); }
+:root:not([data-theme="dark"]) .sb-link:hover { background: var(--surface-2); color: var(--text); transform: none; }
+:root:not([data-theme="dark"]) .sb-link.active { background: var(--primary-soft); color: var(--primary-ink); box-shadow: none; font-weight: 600; }
+:root:not([data-theme="dark"]) .sb-link.active .sb-badge { background: var(--primary); color: #fff; }
+:root:not([data-theme="dark"]) .sb-foot { border-top: 1px solid var(--border); }
+:root:not([data-theme="dark"]) .sb-user-text b { color: var(--text); } :root:not([data-theme="dark"]) .sb-user-text span { color: var(--muted); }
+:root:not([data-theme="dark"]) .sb-user .icon-btn { color: var(--muted); } :root:not([data-theme="dark"]) .sb-user .icon-btn:hover { background: var(--surface-2); color: var(--text); }
+.sb-link { border-radius: 999px; padding: 9px 14px; } .sb-link:hover { transform: none; }
+.sb-create { padding: 4px 12px 8px; flex-shrink: 0; }
+.create-btn { display: inline-flex; align-items: center; gap: 12px; height: 52px; padding: 0 22px 0 16px; border: 0; border-radius: 16px; background: var(--primary-soft); color: var(--primary-ink); font-weight: 600; font-size: 15px; box-shadow: 0 1px 2px rgba(36,32,57,.12), 0 1px 6px rgba(36,32,57,.08); transition: box-shadow .2s, background .2s, transform .15s; }
+.create-btn:hover { box-shadow: 0 2px 6px rgba(36,32,57,.18), 0 4px 14px rgba(36,32,57,.1); background: color-mix(in srgb, var(--primary-soft) 80%, var(--primary) 20%); } .create-btn:active { transform: scale(.97); }
+[data-theme="dark"] .create-btn { background: var(--primary); color: #fff; }
+.app.collapsed .create-btn span { display: none; } .app.collapsed .create-btn { width: 52px; padding: 0; justify-content: center; } .app.collapsed .sb-create { display: flex; justify-content: center; padding-inline: 0; }
+@media (max-width: 1024px) { .app.collapsed .create-btn span { display: inline; } .app.collapsed .create-btn { width: auto; padding: 0 22px 0 16px; } .app.collapsed .sb-create { display: block; padding-inline: 12px; } }
+@media (min-width: 1025px) { .btn-new { display: none; } }
+
+/* ---- topbar ---- */
+.topbar { border-bottom: 1px solid var(--border); }
+.search-trigger { background: var(--surface-2); border-radius: 999px; }
+
+/* ---- flat cards, pill buttons ---- */
+.card, .stat, .proj-card, .kb-card, .modal { box-shadow: none; }
+.modal { border-radius: 24px; box-shadow: var(--shadow-lg); }
+.btn { border-radius: 999px; font-weight: 600; }
+.btn-primary { box-shadow: none; } .btn-primary:hover { box-shadow: 0 1px 3px rgba(36,32,57,.25); }
+.btn-ghost { border-color: var(--border-strong); color: var(--primary-ink); } [data-theme="dark"] .btn-ghost { color: var(--text); }
+.input, .select, textarea.input { border-radius: 10px; }
+.seg { border-radius: 999px; } .seg button { border-radius: 999px; }
+.tabs .tab, .tab { font-weight: 500; }
+.badge, .chip, .count-pill { border-radius: 999px; }
+
+/* ---- Google Tasks style rows: round tick, selection box only on hover ---- */
+.task-row { padding: 10px 16px; }
+.circle { width: 26px; height: 26px; } .circle:hover { border-color: var(--primary); background: var(--primary-soft); }
+.task-row .tr-title { font-weight: 500; }
+.task-row:hover { background: color-mix(in srgb, var(--primary-soft) 55%, var(--surface)); }
+.page-head { margin-bottom: 18px; }
+

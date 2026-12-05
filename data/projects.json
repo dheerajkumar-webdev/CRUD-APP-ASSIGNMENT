@@ -1,0 +1,30 @@
+[
+  {
+    "id": "p1",
+    "name": "Website Redesign",
+    "description": "Redesign the website with a modern look that works well on phones and laptops.",
+    "color": "#7655D9",
+    "deadlineOffset": 15
+  },
+  {
+    "id": "p2",
+    "name": "Mobile App Launch",
+    "description": "Plan, build and publish the first version of the mobile app.",
+    "color": "#2F7DE1",
+    "deadlineOffset": 30
+  },
+  {
+    "id": "p3",
+    "name": "Final Year Project",
+    "description": "Finish the final year project: research chapters, survey analysis and presentation.",
+    "color": "#12A150",
+    "deadlineOffset": 45
+  },
+  {
+    "id": "p4",
+    "name": "Home Renovation",
+    "description": "Repaint the living room, fix the kitchen and update the electrical work.",
+    "color": "#D98A06",
+    "deadlineOffset": 40
+  }
+]

@@ -1,0 +1,5 @@
+/* TaskFlow Pro — dashboard.css : dashboard */
+.db-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.db-grid .card-head .link { font-size: 13px; }
+.db-progress { margin-bottom: 16px; } .db-progress .pc-prog .bar > span { background: var(--primary); }
+.proj-line { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(60px, 1fr) 40px; gap: 12px; align-items: center; padding: 9px 0; color: var(--text); text-decoration: none !important; } .proj-line b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .proj-line small { display: block; } .proj-line em { font-style: normal; font-weight: 700; text-align: right; font-size: 13px; } .proj-line:hover b { color: var(--primary); }
